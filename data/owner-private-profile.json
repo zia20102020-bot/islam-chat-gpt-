@@ -1,0 +1,24 @@
+{
+  "profile": {
+    "fullName": "Hafiz Zia",
+    "age": "16 years",
+    "city": "Samundri, Faisalabad",
+    "school": "Government High School Number 2",
+    "educationClass": "10th-class student",
+    "subject": "Computer Science",
+    "isHafizEQuran": true,
+    "hifzMadrasa": "Faizan-e-Madina, Samundri",
+    "quranTeacher": "Qari Waheed Sahib",
+    "madrasaNazim": "Qari Shoaib Sahib",
+    "friends": [
+      "Fida Hussain",
+      "Umar",
+      "Abdur Rahman",
+      "Saban",
+      "Talha"
+    ],
+    "hasBestFriend": false,
+    "updatedAt": 1795783295684
+  },
+  "memories": []
+}

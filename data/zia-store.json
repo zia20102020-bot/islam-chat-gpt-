@@ -1,0 +1,20 @@
+{
+  "chats": [],
+  "settings": {
+    "name": "Zia",
+    "email": "zia20102020@gmail.com",
+    "customInstructions": "",
+    "theme": "dark",
+    "reasoningMode": "balanced",
+    "voiceName": "Kore",
+    "voiceTone": "auto",
+    "preferredLanguage": "ur-PK",
+    "autoSpeak": false,
+    "autoSendVoice": false,
+    "webSearchEnabled": true,
+    "memoryEnabled": true
+  },
+  "gallery": [],
+  "memories": [],
+  "entertainmentRecords": []
+}

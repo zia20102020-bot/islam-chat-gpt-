@@ -1,0 +1,6 @@
+{
+  "name": "ZIA AI",
+  "description": "ZIA AI — Advanced multilingual AI assistant for intelligent chat, voice interaction, coding, math, and visual analysis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

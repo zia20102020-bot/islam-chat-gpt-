@@ -1,0 +1,32 @@
+{
+  "packageId": "com.zaraai.voiceassistant",
+  "host": "ais-pre-e33dtihwmllpzodyuytw45-555259956940.asia-northeast1.run.app",
+  "name": "ZARA AI",
+  "launcherName": "ZARA AI",
+  "display": "standalone",
+  "themeColor": "#0f766e",
+  "navigationColor": "#0E1116",
+  "backgroundColor": "#0E1116",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ais-pre-e33dtihwmllpzodyuytw45-555259956940.asia-northeast1.run.app/pwa-512x512.png",
+  "maskableIconUrl": "https://ais-pre-e33dtihwmllpzodyuytw45-555259956940.asia-northeast1.run.app/pwa-maskable-512x512.png",
+  "appVersionName": "2.0.0",
+  "appVersionCode": 2,
+  "shortcuts": [
+    {
+      "name": "Start Voice Call",
+      "shortName": "Voice Call",
+      "url": "/?action=voice-call",
+      "chosenIconUrl": "https://ais-pre-e33dtihwmllpzodyuytw45-555259956940.asia-northeast1.run.app/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "fallbackType": "customtabs",
+  "features": {
+    "playBilling": {
+      "enabled": false
+    }
+  },
+  "orientation": "portrait"
+}
